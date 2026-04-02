@@ -1,0 +1,10 @@
+graph TD
+    A[Début du programme] --> B[Initialisation de SDL]
+    B --> C[Création de la fenêtre]
+    C --> D["Création du moteur de rendu (renderer)"]
+    D --> E[Dessiner un fond bleu clair dans la fenêtre]
+    E --> G[Attente des événements utilisateur]
+    G --> H{Événement détecté ?}
+    H -->|Non| G
+    H -->|"Oui (SDL_QUIT)"| K[Nettoyage des ressources]
+    K --> L[Fin du programme]
